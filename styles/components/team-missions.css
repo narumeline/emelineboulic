@@ -1,0 +1,130 @@
+/* Photo (équipe / aperçu) à gauche + liste "Nos missions" à droite */
+.jagu-equipe-section {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 3rem 0 1rem;
+  display: flex;
+  gap: 3rem;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.jagu-equipe-left { /* espace entre l'image et le bloc de texte à droite */
+  flex: 0 0 220px;
+}
+
+.equipe-left-long-texte { /* idem, version pour les longues listes de missions */
+  flex: 0 0 220px;
+  padding-top: 80px;
+}
+
+.jagu-equipe-img {
+  width: 515px;
+  height: 410.03px;
+  object-fit: contain;
+  border-radius: 8px;
+  display: block;
+}
+
+.arcane-equipe-img {
+  width: 515px;
+  height: 410.03px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.mmi-img {
+  width: 515px;
+  height: 510px;
+  object-fit: contain;
+  border-radius: 0px;
+  display: block;
+}
+
+.jagu-equipe-caption {
+  font-size: 0.75rem;
+  color: var(--text-light);
+  text-align: center;
+  margin-top: 0.4rem;
+}
+
+.jagu-equipe-right {
+  flex: 1;
+}
+
+.jagu-section-title {
+  font-family: var(--font-hand);
+  font-size: 1.3rem;
+  font-weight: 400;
+  margin-bottom: 0.8rem;
+}
+
+.jagu-missions {
+  padding-left: 1.2rem;
+  /* font-size: 1.4 rem;  ← invalide (espace) : ignoré par le navigateur, donc retiré */
+  line-height: 1.8;
+}
+
+.jagu-missions li {
+  margin-bottom: 0.2rem;
+}
+
+@media (max-width: 900px) { /* tablette */
+  .jagu-equipe-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+  }
+
+  .jagu-equipe-left {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+  }
+
+  .equipe-left-long-texte {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+  }
+
+  .jagu-equipe-right {
+    width: 100%;
+    max-width: 900px;
+    align-items: center;
+    align-content: center;
+  }
+}
+
+@media (max-width: 680px) { /* mobile */
+  .jagu-equipe-section {
+    flex-direction: column;
+    padding: 0 1.5rem;
+    gap: 1.5rem;
+  }
+
+  .jagu-equipe-left {
+    flex: none;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .equipe-left-long-texte {
+    flex: none;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .jagu-equipe-img {
+    max-width: 280px;
+  }
+}

@@ -1,0 +1,48 @@
+/* Ordinateur avec page web qui défile (scripts/slide-show-labtop.js) */
+.pc-section {
+  display: flex;
+  justify-content: center;
+  padding: 3rem;
+}
+
+.pc-wrapper {
+  position: relative;
+  width: 700px;
+}
+
+.pc-img {
+  width: 100%;
+  display: block;
+  position: relative;
+  z-index: 2;
+}
+
+.pc-screen {
+  position: absolute;
+  top: 6%;
+  left: 11.5%;
+  width: 77%;
+  height: 76%;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.pc-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+  animation: none;
+}
+
+.pc-slide.active {
+  opacity: 1;
+  animation: scrollDown 4s linear forwards;
+}
+
+@keyframes scrollDown {
+  0%   { transform: translateY(0); }
+  100% { transform: translateY(-60%); }
+}

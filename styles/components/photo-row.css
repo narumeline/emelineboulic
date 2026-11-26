@@ -1,0 +1,38 @@
+/* Rangée de photographies */
+.jagu-horizontal-imgs {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  padding: 2rem 3rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.jagu-horizontal-img {
+  width: 70%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+@media (max-width: 900px) {
+  .jagu-horizontal-imgs {
+    padding: 2rem 1.5rem;
+  }
+
+  .jagu-horizontal-img {
+    width: 45%;
+  }
+}
+
+@media (max-width: 680px) {
+  .jagu-horizontal-imgs {
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1.5rem;
+  }
+
+  .jagu-horizontal-img {
+    width: 100%;
+  }
+}

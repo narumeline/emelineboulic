@@ -1,0 +1,118 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendrier Arcane</title>
+  <link rel="stylesheet" href="../styles/main.css" />
+  <link rel="stylesheet" href="../styles/pages/projet.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- appel des scripts javascripts pour la page -->
+  <!-- BALISES -->
+  <script src="../scripts/balises/nav-bar.js" defer></script>
+  <script src="../scripts/balises/contact-form.js" defer></script>
+  <script src="../scripts/balises/social-cta.js" defer></script>
+  <!-- SCRIPTS -->
+  <script src="../scripts/slide-show-phone.js"></script>
+  
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav-bar></nav-bar>
+
+
+  <!-- TITRE -->
+  <section class="jagu-hero">
+    <h1 class="jagu-titre">Concept de Calendrier de l’Avent digital dans Arcane</h1>
+    <p class="jagu-meta">📍 IUT de Lannion - Workshop de Noël – Projet de 3e année BUT MMI – Durée : 1 semaine</p>
+
+    <p class="jagu-intro">
+      Heimerdinger et Ekko invitent les habitants de Zaun à décorer 
+      leur ville pour Noël via une application mobile. Chaque jour, 
+      le calendrier débloque un nouvel outil de dessin (sprays, armes
+      à peinture style Splatoon) pour créer des graffitis visibles 
+      dans les rues du bidonville.
+    </p>
+
+    <a href="https://www.canva.com/design/DAG8nlhUBiM/uJZ7bJlkWCLrEhCWb8TRyg/view?utm_content=DAG8nlhUBiM&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h719a84ca30" class="btn-primary jagu-dossier">Dossier en ligne</a>
+  </section>
+
+  <!-- PHOTO EQUIPE + MISSIONS -->
+  <section class="jagu-equipe-section">
+    <div class="jagu-equipe-left">
+      <img src="../assets/projets/arcane/Equipe_arcane_workshp_de_noel.jpg" alt="Équipe Arcane" class="arcane-equipe-img" onerror="this.style.background='#D1D5E0';this.style.height='220px';this.style.display='block';this.removeAttribute('src')" />
+      <p class="jagu-equipe-caption">Équipe Arcane</p>
+    </div>
+    <div class="jagu-equipe-right">
+      <h2 class="jagu-section-title">Nos missions</h2>
+      <ul class="jagu-missions">
+        <li>Réaliser un benchmark des calendriers et une veille technologique.</li>
+        <li>Créer un storytelling cohérent entre Arcane et l'application.</li>
+        <li>Créer une charte graphique et des éléments graphiques.</li>
+        <li>Modéliser des objets du calendrier et générer des visuels réalistes.</li>
+        <li>Créer des visuels de kakemono et les imprimer au makerspace.</li>
+        <li>Décorer notre stand dans le thème d'Arcane.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PANNEAU IMAGES -->
+  <section class="jagu-panneaux">
+    <div class="jagu-panneau-left">
+      <img src="../assets/projets/arcane/kakemono.png" alt="Design du panneau" class="jagu-panneau-img" onerror="this.style.background='#D1D5E0';this.style.display='block';this.removeAttribute('src')" />
+    </div>
+    <div class="jagu-panneau-right">
+      <img src="../assets/projets/arcane/affiches_kakemonos.jpg" alt="Panneau en situation" class="jagu-panneau-img" onerror="this.style.background='#D1D5E0';this.style.display='block';this.removeAttribute('src')" />
+    </div>
+  </section>
+
+
+   <!-- TELEPHONE MOCKUP -->
+  <section class="jagu-phone-section">
+    <div class="jagu-phone-wrapper">
+      <img src="../assets/projets/telephone_écran_vide.png" alt="Téléphone" class="jagu-phone-img" />
+      <div class="arcane-phone-screen">
+        <img src="../assets/projets/arcane/arcane image 1.png" alt="App screen 1" class="phone-slide-arcane active" />
+        <img src="../assets/projets/arcane/arcane image 2.png" alt="App screen 2" class="phone-slide-arcane" />
+        <img src="../assets/projets/arcane/arcane image 3.png" alt="App screen 3" class="phone-slide-arcane" />
+        <img src="../assets/projets/arcane/arcane image 4.png" alt="App screen 4" class="phone-slide-arcane" />
+        <img src="../assets/projets/arcane/arcane image 5.png" alt="App screen 5" class="phone-slide-arcane" />
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARTE GRAPHIQUE -->
+  <section class="jagu-charte">
+  <div class="jagu-charte-inner">  
+    <div class="jagu-charte-typo">
+      <p class="arcane-font-name">Arcane Nine</p>
+      <p class="arcane-font-sub">Cormorant Garamond</p>
+      <p class="jagu-font-sub">Inter</p>
+
+    </div>
+    <div class="jagu-charte-couleurs">
+      <img src="../assets/projets/arcane/id_visuelle_arcane.png" alt="Palette de couleurs" class="jagu-couleurs-img" />
+    </div>
+  </div>
+</section>
+
+
+  <!-- SOCIAL CTA -->
+  <social-cta></social-cta>
+
+
+  <!-- CONTACT -->
+  <contact-form></contact-form>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Site développé par &nbsp;<span class="footer-name">「 ✦ Emeline Boulic ✦ 」</span></p>
+  </footer>
+
+  <script>initSlideshowPhone('.phone-slide-arcane');//active le slide show</script>
+
+</body>
+</html>

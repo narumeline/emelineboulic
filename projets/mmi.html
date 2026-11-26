@@ -1,0 +1,124 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MMI Lannion</title>
+  <link rel="stylesheet" href="../styles/main.css" />
+  <link rel="stylesheet" href="../styles/pages/projet.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=MuseoModerno:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- appel des scripts javascripts pour la page -->
+  <!-- BALISES -->
+  <script src="../scripts/balises/nav-bar.js" defer></script>
+  <script src="../scripts/balises/contact-form.js" defer></script>
+  <script src="../scripts/balises/social-cta.js" defer></script>
+  <!-- SCRIPTS -->
+  <script src="../scripts/slide-show-phone.js"></script>
+
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav-bar></nav-bar>
+
+
+  <!-- TITRE -->
+  <section class="jagu-hero">
+    <h1 class="jagu-titre">Proposition de calendrier éditorial pour la formation MMI Lannion</h1>
+    <p class="jagu-meta">📍 IUT de Lannion – Projet de 3e année BUT MMI</p>
+
+    <p class="jagu-intro">
+      Afin d'augmenter la notoriété de la formation MMI à l'IUT de 
+      Lannion et de renforcer sa crédibilité, notre équipe propose 
+      un calendrier éditorial pour les publications du mois d’avril 
+      sur Instagram et LinkedIn.
+    </p>
+
+    <a href="https://www.canva.com/design/DAHDUUepVX8/Pytz3Y7GeSGAwswGly8ldA/view?utm_content=DAHDUUepVX8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h075c096d0b" class="btn-primary jagu-dossier">Dossier en ligne</a>
+  </section>
+
+  <!-- MISSIONS -->
+  <section class="jagu-equipe-section">
+     
+    <div class="jagu-equipe-left">
+      <img src="../assets/projets/mmi/compte_mmi.png" alt="Apercu du compte Instagram MMI Lannion"  class="mmi-img" onerror="this.style.background='#D1D5E0';this.style.height='220px';this.style.display='block';this.removeAttribute('src')" />
+    </div>
+    
+    <!--
+      <div class="services-visual">
+        <img id="serviceImage" src="../assets/projets/mmi/compte_mmi.png" alt="Apercu du compte Instagram MMI Lannion" class="hero-photo"/>
+      </div>
+       -->
+    <div class="jagu-equipe-right">
+      <h2 class="jagu-section-title">Nos missions</h2>
+      <ul class="jagu-missions">
+        <li>Audit des publications des autres comptes MMI en France.</li>
+        <li>Élaboration du calendrier éditorial.</li>
+        <li>Rédaction des légendes (captions) et suivi des indicateurs de performance (KPI).</li>
+        <li>Production des templates (photos, carrousels, vidéos, stories).</li>
+        <li>Export des contenus finalisés et rangement.</li>
+        <li>Organisation pour l'équipe éditoriale étudiante.</li>
+      </ul>
+    </div>
+  </section>
+ 
+
+ <!-- Calendrier -->
+  <section class="alep-charte">
+  <div class="alep-charte-inner">
+    <div class="alep-charte-typo">
+    </div>
+    <div class="alep-charte-couleurs">
+      <img style="margin: 5rem 0" src="../assets/projets/mmi/Calendrier éditorial MMI.png" alt="Calendrier éditorial MMI Lannion" class="jagu-couleurs-img" />
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- CHARTE GRAPHIQUE -->
+  <section class="jagu-charte">
+  <div class="jagu-charte-inner">
+    <div class="jagu-charte-typo">
+      <p class="mmi-font-name">MUSEO MODERNO</p>
+      <p class="mmi-font-sub">Aileron</p>
+    </div>
+    <div class="jagu-charte-couleurs">
+      <img src="../assets/projets/mmi/couleurs_mmi.png" alt="Palette de couleurs" class="jagu-couleurs-img" />
+    </div>
+  </div>
+</section>
+
+
+  <!-- TELEPHONE MOCKUP -->
+  <section class="jagu-phone-section">
+    <div class="jagu-phone-wrapper">
+      <img src="../assets/projets/telephone_écran_vide.png" alt="Téléphone" class="jagu-phone-img" />
+      <div class="jagu-phone-screen">
+        <img src="../assets/projets/mmi/mmi image 1.png" alt="App screen 1" class="phone-slide active" />
+        <img src="../assets/projets/mmi/mmi image 2.png" alt="App screen 2" class="phone-slide" />
+        <img src="../assets/projets/mmi/mmi image 3.png" alt="App screen 3" class="phone-slide" />
+        <img src="../assets/projets/mmi/mmi image 4.png" alt="App screen 4" class="phone-slide" />
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SOCIAL CTA -->
+  <social-cta></social-cta>
+
+  <!-- CONTACT -->
+  <contact-form></contact-form>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Site développé par &nbsp;<span class="footer-name">「 ✦ Emeline Boulic ✦ 」</span></p>
+  </footer>
+
+
+  <script>initSlideshowPhone('.phone-slide');//active le slide show</script>
+
+</body>
+</html>

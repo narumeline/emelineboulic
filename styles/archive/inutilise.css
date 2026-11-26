@@ -1,0 +1,252 @@
+/* =========================================================
+   STYLES INUTILISÉS
+   Ces règles n'étaient utilisées par aucune page ni aucun script
+   (vérifié sur index, apropos, projets/* et les balises JS).
+   Ce fichier n'est lié nulle part : tu peux le supprimer,
+   ou l'importer (@import) si tu réutilises un de ces blocs.
+   ========================================================= */
+
+/* ── Décor du hero (ancienne version) ── */
+.sparkle {
+  position: absolute;
+  color: var(--blue);
+  font-size: 1.4rem;
+}
+
+.sparkle.top-left {
+  top: -1.5rem;
+  left: -1.5rem;
+}
+
+.hero-avatar-bubble {
+  position: absolute;
+  bottom: -1rem;
+  right: -1rem;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--placeholder);
+  border: 3px solid var(--cream);
+  overflow: hidden;
+}
+
+/* ── Onglets de filtre (bloc commenté dans index.html) ── */
+.filter-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.filter-btn {
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--blue-light);
+  background: transparent;
+  font-size: 0.78rem;
+  font-family: var(--font-body);
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--blue);
+  color: white;
+  border-color: var(--blue);
+}
+
+/* ── Images de remplacement ── */
+.img-placeholder {
+  width: 100%;
+  aspect-ratio: 4/3;
+  background: var(--placeholder);
+  border-radius: 8px;
+}
+
+.stage-img {
+  flex: 0 0 100px;
+}
+
+.stage-img .img-placeholder {
+  aspect-ratio: 16/9;
+  max-width: 350px;
+}
+
+.projet-preview-img {
+  width: 100%;
+}
+
+.projet-preview-img .img-placeholder {
+  aspect-ratio: 3/4;
+  width: 100%;
+}
+
+/* ── Ancienne page de détail projet ── */
+.projet-detail {
+  padding: 3rem 3rem 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.projet-layout {
+  display: flex;
+  gap: 2.5rem;
+  margin-top: 1.5rem;
+  align-items: flex-start;
+}
+
+.projet-info {
+  flex: 1;
+}
+
+.projet-title { /* titres des projets */
+  font-family: var(--font-hand);
+  font-size: 2.4rem;
+  font-weight: 400;
+  line-height: 1.4;
+  margin-bottom: 0.5rem;
+}
+
+.projet-meta {
+  font-size: 1rem;
+  color: var(--text-light);
+  margin-bottom: 1.2rem;
+}
+
+.projet-section-title {
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin: 1rem 0 0.4rem;
+}
+
+.projet-info p {
+  margin-bottom: 0.5rem;
+}
+
+.projet-info ul {
+  padding-left: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.projet-info ul li {
+  margin-bottom: 0.2rem;
+}
+
+.projet-side {
+  flex: 0 0 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.voir-projet-btn {
+  width: 100%;
+  text-align: center;
+}
+
+.jagu-couleur span {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: #222;
+}
+
+/* ── Fenêtre modale / lightbox ── */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  z-index: 1000;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-overlay.active {
+  display: flex;
+}
+
+.modal-box {
+  background: var(--cream);
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 90vw;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  min-width: 300px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: var(--text);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.modal-close:hover {
+  background: rgba(0,0,0,0.1);
+}
+
+.modal-title {
+  font-family: var(--font-hand);
+  font-size: 1.3rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.modal-preview.horizontal .modal-img {
+  width: 80vw;
+  max-width: 900px;
+  aspect-ratio: 16/9;
+  background: var(--placeholder);
+  border-radius: 8px;
+}
+
+.modal-preview.vertical .modal-img {
+  width: 40vw;
+  max-width: 400px;
+  aspect-ratio: 9/16;
+  background: var(--placeholder);
+  border-radius: 8px;
+  margin: 0 auto;
+  display: block;
+}
+
+/* ── Responsive des blocs ci-dessus ── */
+@media (max-width: 680px) {
+  .services-visual .img-placeholder {
+    max-width: 260px;
+  }
+
+  .projet-layout {
+    flex-direction: column;
+  }
+
+  .projet-side {
+    flex: none;
+    width: 100%;
+  }
+
+  .modal-preview.horizontal .modal-img {
+    width: 90vw;
+  }
+
+  .modal-preview.vertical .modal-img {
+    width: 70vw;
+  }
+}

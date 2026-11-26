@@ -1,0 +1,15 @@
+/* Pied de page */
+.footer {
+  background: var(--footer-bg);
+  padding: 1.2rem 3rem;
+  text-align: right;
+}
+
+.footer p {
+  font-size: 0.85rem;
+  color: var(--text);
+}
+
+.footer-name {
+  font-weight: 500;
+}

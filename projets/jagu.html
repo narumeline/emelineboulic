@@ -1,0 +1,118 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Roche Jagu</title>
+  <link rel="stylesheet" href="../styles/main.css" />
+  <link rel="stylesheet" href="../styles/pages/projet.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet" />
+  <!-- appel des scripts javascripts pour la page -->
+  <!-- BALISES -->
+  <script src="../scripts/balises/nav-bar.js" defer></script>
+  <script src="../scripts/balises/contact-form.js" defer></script>
+  <script src="../scripts/balises/social-cta.js" defer></script>
+  <!-- SCRIPTS -->
+  <script src="../scripts/slide-show-phone.js"></script>
+
+
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav-bar></nav-bar>
+
+
+  <!-- TITRE -->
+  <section class="jagu-hero">
+    <h1 class="jagu-titre">Concept de signalétique et d'application pour la Roche Jagu</h1>
+    <p class="jagu-meta">📍 IUT de Lannion – Projet de 3e année BUT MMI – Équipe "Breizh Design"</p>
+
+    <p class="jagu-intro">
+      Le parc de la Roche Jagu (Côtes-d'Armor) contient une 
+      mosaïque de paysages et une grande diversité de faune 
+      et de flore. C'est un endroit idéal pour se ressourcer, 
+      mais qui manque de signalétique. Notre équipe a conçu 
+      des panneaux simples, lisibles qui seraient en acier 
+      corten, accompagnés d'une application mobile de 
+      découverte de la faune et de la flore.
+    </p>
+
+    <a href="https://www.canva.com/design/DAG_skdzqvw/CGLV0SA06Yy0dsqFqJptvw/view?utm_content=DAG_skdzqvw&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hf516eb46cd" class="btn-primary jagu-dossier">Dossier en ligne</a>
+  </section>
+
+  <!-- PHOTO EQUIPE + MISSIONS -->
+  <section class="jagu-equipe-section">
+    <div class="equipe-left-long-texte">
+      <img src="../assets/projets/jagu/jagu-equipe.png" alt="Équipe Breizh design" class="jagu-equipe-img" onerror="this.style.background='#D1D5E0';this.style.height='220px';this.style.display='block';this.removeAttribute('src')" />
+      <p class="jagu-equipe-caption">Équipe Breizh design</p>
+    </div>
+    <div class="jagu-equipe-right">
+      <h2 class="jagu-section-title">Nos missions</h2>
+      <ul class="jagu-missions">
+        <li>Planification du projet avec Trello et Google Docs.</li>
+        <li>Recherches documentaires et graphiques.</li>
+        <li>Repérage sur site et interview du chef jardinier Jean-Baptiste Bahier.</li>
+        <li>Conception de 3 propositions de panneaux.</li>
+        <li>Rédaction d'un dossier de présentation avec justifications.</li>
+        <li>Présentation sur site de la proposition choisie.</li>
+        <li>Fabrication de maquettes physiques en bois et en carton au makerspace.</li>
+        <li>Création d'une application mobile de découverte de la flore.</li>
+        <li>Illustration graphique de la flore locale.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PANNEAU IMAGES -->
+  <section class="jagu-panneaux">
+    <div class="jagu-panneau-left">
+      <img src="../assets/projets/jagu/jagu-panneau-design.png" alt="Design du panneau" class="jagu-panneau-img" onerror="this.style.background='#D1D5E0';this.style.display='block';this.removeAttribute('src')" />
+    </div>
+    <div class="jagu-panneau-right">
+      <img src="../assets/projets/jagu/jagu-panneau-photo.png" alt="Panneau en situation" class="jagu-panneau-img" onerror="this.style.background='#D1D5E0';this.style.display='block';this.removeAttribute('src')" />
+    </div>
+  </section>
+
+  <!-- TELEPHONE MOCKUP -->
+  <section class="jagu-phone-section">
+    <div class="jagu-phone-wrapper">
+      <img src="../assets/projets/telephone_écran_vide.png" alt="Téléphone" class="jagu-phone-img" />
+      <div class="jagu-phone-screen">
+        <img src="../assets/projets/jagu/image_1.png" alt="App screen 1" class="phone-slide active" />
+        <img src="../assets/projets/jagu/image_2.png" alt="App screen 2" class="phone-slide" />
+        <img src="../assets/projets/jagu/image_3.png" alt="App screen 3" class="phone-slide" />
+        <img src="../assets/projets/jagu/image_4.png" alt="App screen 4" class="phone-slide" />
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARTE GRAPHIQUE -->
+  <section class="jagu-charte">
+  <div class="jagu-charte-inner">
+    <div class="jagu-charte-typo">
+      <p class="jagu-font-name">Instrument Serif</p>
+      <p class="jagu-font-sub">Inter</p>
+    </div>
+    <div class="jagu-charte-couleurs">
+      <img src="../assets/projets/jagu/couleurs_app_jagu.png" alt="Palette de couleurs" class="jagu-couleurs-img" />
+    </div>
+  </div>
+</section>
+
+
+  <!-- SOCIAL CTA -->
+  <social-cta></social-cta>
+
+
+  <!-- CONTACT -->
+  <contact-form></contact-form>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Site développé par &nbsp;<span class="footer-name">「 ✦ Emeline Boulic ✦ 」</span></p>
+  </footer>
+
+  <script>initSlideshowPhone('.phone-slide');</script>
+
+</body>
+</html>

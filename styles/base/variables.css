@@ -1,0 +1,20 @@
+/* Variables globales : couleurs et polices.
+   Modifier ici pour changer le thème de tout le site. */
+:root {
+  --cream: #FFFBF1;
+  --cream-dark: #F5F2DA;
+  --blue: #6289FF;
+  --blue-soft: #ADC1FF;
+  --blue-light: #C5D3FF;
+  --blue-dark: #4a6fe0;
+  --text: #222222;
+  --text-light: #555555;
+  --placeholder: #D1D5E0;
+  --footer-bg: #ADC1FF;
+  --white: #ffffff;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-hand: 'Simple Handmade', 'Caveat', cursive;
+  --font-body: 'DM Sans', sans-serif;
+  --font-museo: 'MuseoModerno', sans-serif;
+  --font-aileron: 'Aileron', sans-serif;
+}

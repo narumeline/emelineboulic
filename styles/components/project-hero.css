@@ -1,0 +1,44 @@
+/* En-tête d'une page projet : titre, méta, intro, bouton "Dossier en ligne" */
+.jagu-hero {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2.5rem 3rem 1.5rem;
+  text-align: center;
+}
+
+.jagu-titre {
+  font-family: var(--font-hand);
+  font-size: 1.8rem;
+  font-weight: 400;
+  line-height: 1.3;
+  margin-bottom: 1.2rem;
+}
+
+.jagu-meta {
+  font-size: 1rem;
+  color: var(--blue);
+  margin-bottom: 0.8rem;
+  font-weight: 500;
+}
+
+.jagu-intro {
+  /* font-size: 1 rem;  ← invalide (espace) : ignoré par le navigateur, donc retiré */
+  line-height: 1.7;
+  max-width: 680px;
+  margin: 0 auto 1.5rem;
+  color: var(--text);
+}
+
+.jagu-dossier {
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 680px) {
+  .jagu-hero {
+    padding: 2rem 1.5rem 1rem;
+  }
+
+  .jagu-titre {
+    font-size: 1.3rem;
+  }
+}

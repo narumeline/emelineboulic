@@ -1,0 +1,58 @@
+/* Bloc "suis-moi sur les réseaux" (<social-cta>) */
+.social-cta {
+  padding: 3rem 3rem;
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  max-width: 900px;
+  margin: 0 auto;
+  justify-content: center;
+}
+
+.social-cta p {
+  font-family: var(--font-hand);
+  font-size: 1.4rem;
+  line-height: 1.5;
+}
+
+.social-cta-apropos {
+  flex-direction: row;
+  justify-content: center;
+}
+
+.social-icons {
+  display: flex;
+  gap: 0.8rem;
+  flex-shrink: 0;
+}
+
+.social-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.social-icon:hover {
+  transform: scale(1.08);
+  opacity: 0.9;
+}
+
+.social-icon.linkedin {
+  background: var(--blue);
+}
+
+.social-icon.instagram {
+  background: var(--blue);
+}
+
+@media (max-width: 680px) {
+  .social-cta {
+    flex-direction: column;
+    padding: 2rem 1.5rem;
+    gap: 1.5rem;
+  }
+}

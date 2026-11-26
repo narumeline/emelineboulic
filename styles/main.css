@@ -1,0 +1,19 @@
+/* =========================================
+   MAIN.CSS – à lier dans TOUTES les pages
+   Contient la base + les composants présents partout
+   (navbar, boutons, réseaux sociaux, contact, footer).
+   Les styles propres à une page sont dans pages/.
+   ========================================= */
+
+/* Base */
+@import url("base/variables.css");
+@import url("base/fonts.css");
+@import url("base/reset.css");
+
+/* Composants globaux (utilisés par les balises <nav-bar>, <social-cta>, <contact-form>…) */
+@import url("components/section-title.css");
+@import url("components/navbar.css");
+@import url("components/buttons.css");
+@import url("components/social-cta.css");
+@import url("components/contact-form.css");
+@import url("components/footer.css");

@@ -1,0 +1,14 @@
+/* =========================================
+   PAGES PROJETS (projets/*.html)
+   À lier APRÈS main.css.
+   Chaque bloc est un composant réutilisable :
+   retire la ligne @import d'un bloc que la page n'utilise pas.
+   ========================================= */
+@import url("../components/project-hero.css");     /* titre, méta, intro, bouton dossier */
+@import url("../components/team-missions.css");    /* photo d'équipe + liste de missions */
+@import url("../components/panneaux.css");         /* deux visuels côte à côte */
+@import url("../components/photo-row.css");        /* rangée de photos */
+@import url("../components/phone-mockup.css");     /* téléphone + slideshow */
+@import url("../components/pc-mockup.css");        /* ordinateur + défilement */
+@import url("../components/charte-graphique.css"); /* typos + palette */
+@import url("../components/media-embeds.css");     /* reels Instagram + vidéo Drive */

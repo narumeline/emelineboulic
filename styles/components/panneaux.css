@@ -1,0 +1,45 @@
+/* Deux visuels côte à côte (panneaux, kakemonos…) */
+.jagu-panneaux {
+  max-width: 900px;
+  margin: 8.5rem auto;
+  padding: 0 3rem;
+  display: flex;
+  gap: 10rem;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.jagu-panneau-left {
+  flex: 0 0 350px;
+}
+
+.jagu-panneau-right {
+  flex: 0 0 380px;
+}
+
+.jagu-panneau-img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: contain;
+  border-radius: 8px;
+  display: block;
+  background: transparent;
+}
+
+@media (max-width: 900px) {
+  .jagu-panneaux {
+    gap: 3rem;
+  }
+}
+
+@media (max-width: 680px) {
+  .jagu-panneaux {
+    flex-direction: column;
+    padding: 0 1.5rem;
+  }
+
+  .jagu-panneau-left {
+    flex: none;
+    width: 100%;
+  }
+}

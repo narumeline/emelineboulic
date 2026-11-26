@@ -1,0 +1,16 @@
+/* Polices locales (fichiers dans styles/fonts/).
+   Les chemins url() sont relatifs à CE fichier (styles/base/). */
+@font-face {
+  font-family: 'Arcane Nine';
+  src: url('../fonts/Arcane Nine.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Bauhaus 93 Remastered";
+  src: url("../fonts/Bauhaus93Remastered-Regular.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}

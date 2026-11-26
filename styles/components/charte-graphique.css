@@ -1,0 +1,111 @@
+/* Charte graphique : typographies + palette de couleurs */
+.jagu-charte {
+  max-width: 900px;
+  margin: 1rem auto 3rem;
+  padding: 0 3rem;
+}
+
+.alep-charte-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.alep-charte-typo {
+  text-align: center;
+}
+
+.alep-charte-couleurs {
+  width: 50%;
+  border-radius: 6px;
+  display: block;
+}
+
+.jagu-charte-inner {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.jagu-charte-typo {
+  flex: 0 0 auto;
+}
+
+/* ── Typographies, une paire de classes par projet ── */
+.jagu-font-name {
+  font-family: 'Georgia', serif;
+  font-size: 1.3rem;
+  line-height: 1.4;
+}
+
+.alep-font-name {
+  font-family: 'Garamond';
+  font-size: 1.3rem;
+  line-height: 1.4;
+}
+
+.alep-font-name2 {
+  font-family: 'Helvetica World';
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+.alep-font-sub {
+  font-family: 'Roboto';
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+.mmi-font-name {
+  font-family: MuseoModerno;
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+.mmi-font-sub {
+  font-family: var(--font-aileron);
+  font-weight: bold;
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+.arcane-font-name {
+  font-family: 'Arcane Nine', sans-serif;
+  font-size: 2rem;
+  color: var(--text-light);
+}
+
+.arcane-font-sub {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1rem;
+  color: var(--text-light);
+}
+
+/* ── Palette ── */
+.jagu-charte-couleurs {
+  display: flex;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.jagu-couleurs-img {
+  width: 100%;
+  border-radius: 6px;
+  display: block;
+}
+
+@media (max-width: 680px) {
+  .alep-charte-inner {
+    padding: 0 1.5rem;
+  }
+
+  .jagu-charte-inner {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .jagu-charte {
+    padding: 0 1.5rem;
+  }
+}
